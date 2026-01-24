@@ -82,7 +82,7 @@ and solid knowledge of <strong>database design, optimization, and data modeling<
 ### 🛠️ Tools & Workflow
 <p>
   <img src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" height="42" />
-  <img src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png" height="42" />
+  <!-- <img src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png" height="42" /> -->
   <img src="https://raw.githubusercontent.com/github/explore/main/topics/npm/npm.png" height="42" />
   <img src="https://raw.githubusercontent.com/github/explore/main/topics/visual-studio-code/visual-studio-code.png" height="42" />
 </p>
